@@ -3,7 +3,7 @@
 I'm currently a Master's stduent at the University of Toronto, pursuing research in Conversational Recommender Systems! I graduated from U of T Engineering Science with a major in Machine Intelligence. I enjoy competitive programming as well as working on cool projects and exploring new tech!
 
 ### 💻 I'm currently working as....
-- Applied Scientist @ [Amazon](https://www.amazon.science/), working on GenAI for Conversational Ad Systems! 💬
+- Applied Scientist II @ [Amazon](https://www.amazon.science/), building Sponsored Prompts from the ground up! 💬
 
 ### 🌱 Previously worked as...
 - Research Assistant @ [D3M Lab, University of Toronto](https://d3m.mie.utoronto.ca/), working on conversation recommender systems research led by Prof. Scott Sanner! ⚛
